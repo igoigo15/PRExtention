@@ -1,0 +1,36 @@
+<Window x:Class="ReviewAssistant.Settings.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ReviewAssistant Settings" Height="220" Width="420">
+    <Grid Margin="8">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" Margin="0,4">
+            <TextBlock Width="120">Organization</TextBlock>
+            <TextBox Name="OrgBox" Width="240"/>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" Grid.Row="1" Margin="0,4">
+            <TextBlock Width="120">Project</TextBlock>
+            <TextBox Name="ProjectBox" Width="240"/>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" Grid.Row="2" Margin="0,4">
+            <TextBlock Width="120">Repository</TextBlock>
+            <TextBox Name="RepoBox" Width="240"/>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" Grid.Row="3" Margin="0,4">
+            <TextBlock Width="120">PAT</TextBlock>
+            <PasswordBox Name="PatBox" Width="240"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="4" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,8,0,0">
+            <Button Width="80" Margin="4" Click="Ok_Click">OK</Button>
+            <Button Width="80" Margin="4" Click="Cancel_Click">Cancel</Button>
+        </StackPanel>
+    </Grid>
+</Window>
